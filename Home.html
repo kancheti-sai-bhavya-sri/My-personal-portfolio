@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sai Bhavya Sri | Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <nav>
+    <div class="logo">Sai Bhavya Sri</div>
+    <ul class="nav-links">
+      <li><a href="Home.html">Home</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="certifications.html">Certifications</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="achievements.html">Skills</a></li>
+    </ul>
+  </nav>
+
+  <!-- Main Section -->
+  <main class="hero">
+    <div class="hero-text">
+      <h1>Sai Bhavya Sri</h1>
+      <p id="typing-text"></p>
+    </div>
+    <div class="hero-img">
+      <img src="pic1.jpg" alt="Sai Bhavya Sri" />
+    </div>
+  </main>
+  <script>
+    const text = "I am a 2024 graduate in Information Technology with a strong academic background and hands-on experience in machine learning projects. I possess strong problem-solving skills and a passion for technology, particularly in utilizing data for insightful decision-making. I am eager to contribute to a reputable organization where I can apply my skills and grow professionally.";
+    
+    const typingElement = document.getElementById("typing-text");
+    let index = 0;
+  
+    function typeText() {
+      if (index < text.length) {
+        typingElement.innerHTML += text.charAt(index);
+        index++;
+        setTimeout(typeText, 25); // typing speed (lower = faster)
+      }
+    }
+  
+    window.onload = typeText;
+  </script>
+  
+</body>
+</html>

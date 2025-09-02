@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Sai Bhavya Sri</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="projects-page">
+  <nav>
+    <div class="logo">Sai Bhavya Sri</div>
+    <ul class="nav-links">
+      <li><a href="Home.html">Home</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="certifications.html">Certifications</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="achievements.html">Skills</a></li>
+    </ul>
+  </nav>
+
+  <section class="projects-section">
+    <h2>My Projects</h2>
+
+    <!-- Project 1 -->
+    <div class="project fade-in">
+      <h3 onclick="toggleDetails(this)">1. Student Expression Prediction in E-Learning Platforms</h3>
+      <p class="short-desc">CNN model to analyze and predict student emotions for improving engagement in online platforms.</p>
+      <div class="details">
+        <p><strong>Aim:</strong> To detect and classify student engagement through facial expressions using CNN.</p>
+        <p><strong>Algorithm:</strong> Convolutional Neural Network (CNN) for image classification and emotion labeling.</p>
+        <p><strong>Process:</strong> Collected student images via webcam, preprocessed images, trained CNN with labeled emotions, and displayed engagement reports on faculty dashboard.</p>
+      </div>
+    </div>
+
+    <!-- Project 2 -->
+    <div class="project fade-in">
+      <h3 onclick="toggleDetails(this)">2. Plastic Pollution Awareness Campaign</h3>
+      <p class="short-desc">Social awareness campaign conducted in villages using posters and interactive education.</p>
+      <div class="details">
+        <p><strong>Aim:</strong> To educate children and communities about plastic pollution and safety through outreach.</p>
+        <p><strong>Algorithm:</strong> Not applicable (social project).</p>
+        <p><strong>Process:</strong> Conducted surveys, designed posters, engaged students with awareness games, and promoted proper plastic disposal practices.</p>
+      </div>
+    </div>
+
+    <!-- Project 3 -->
+    <div class="project fade-in">
+      <h3 onclick="toggleDetails(this)">3. Financial Target Operation Tracker</h3>
+      <p class="short-desc">Python tool to calculate minimum steps to reach a financial target using + and × operations.</p>
+      <div class="details">
+        <p><strong>Aim:</strong> To create an efficient tool to compute minimum operations to reach a financial goal.</p>
+        <p><strong>Algorithm:</strong> BFS (Breadth First Search) to explore addition and multiplication paths optimally.</p>
+        <p><strong>Process:</strong> Input initial amount and target, apply + or ×, track operation count with BFS queue until the target is met.</p>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    // Scroll animation
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("show");
+        }
+      });
+    });
+    document.querySelectorAll('.fade-in').forEach(el => {
+      observer.observe(el);
+    });
+
+    // Toggle project details
+    function toggleDetails(heading) {
+      const details = heading.nextElementSibling.nextElementSibling;
+      details.classList.toggle("expanded");
+    }
+  </script>
+</body>
+</html>
